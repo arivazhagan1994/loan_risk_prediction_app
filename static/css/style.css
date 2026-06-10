@@ -1,0 +1,39 @@
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f4f6f9 !important;
+    color: #333d47;
+}
+
+.font-label {
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: #495057;
+}
+
+.text-fields-box, .dropdown-field {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    padding: 0.6rem 0.75rem;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.text-fields-box:focus, .dropdown-field:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.tracking-wider {
+    letter-spacing: 0.05em;
+}
+
+.shadow-inner-card {
+    box-shadow: inset 0 1px 3px rgba(0,0,0,.05), 0 4px 6px rgba(0,0,0,.02);
+}
+
+#probabilityProgressBar {
+    transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
